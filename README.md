@@ -1,4 +1,7 @@
 # Project: Automatic Hate Speech Detection using TF-IDF Vectorization and Ensemble Machine Learning Approach
+
+**Research Paper:** [Automatic Hate Speech Detection using Ensemble Method and Natural Language Processing Techniques](https://ieeexplore.ieee.org/document/10276372)
+
 A model that incorporates TF-IDF vectorization for feature extraction and employs an ensemble machine learning approach (an ensemble of Support Vector and Random Forest classifier) to accurately classify hateful and offensive content. The end application is a user-friendly Web Application that seamlessly handles textual inputs in both English and Hindi-English code mix language. Through advanced classification techniques, the underlying model accurately classifies the input as hate speech, offensive content, or neutral, based on its content.
 # System Design and Steps Involved
 ## 1. Dataset Collection
